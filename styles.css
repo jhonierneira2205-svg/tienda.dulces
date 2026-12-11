@@ -1,0 +1,194 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #fcfcfc;
+    color: #2b2d42;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #a2d2ff;
+    color: #1d3557;
+    padding: 16px 24px;
+}
+
+.topbar button {
+    background-color: #ffffff;
+    color: #1d3557;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.container {
+    display: flex;
+    gap: 24px;
+    padding: 24px;
+    align-items: flex-start;
+}
+
+.catalog-section {
+    flex: 1;
+}
+
+.catalog-section h2,
+.cart-panel h2 {
+    margin-bottom: 16px;
+}
+
+.catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    border-radius: 12px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 14px;
+    border: 2px solid transparent;
+}
+
+.card-price {
+    font-size: 1.15rem;
+    font-weight: bold;
+    margin-top: 6px;
+}
+
+.btn-add,
+.btn-primary {
+    border: none;
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: opacity 0.2s;
+}
+
+.btn-add:hover,
+.btn-primary:hover {
+    opacity: 0.85;
+}
+
+.catalog-grid .card:nth-child(1) {
+    background-color: #d8f3dc;
+    border-color: #95d5b2;
+    color: #1b4332;
+}
+.catalog-grid .card:nth-child(1) .card-price {
+    color: #2d6a4f;
+}
+.catalog-grid .card:nth-child(1) .btn-add {
+    background-color: #74c69d;
+    color: #081c15;
+}
+
+.catalog-grid .card:nth-child(2) {
+    background-color: #ede0d4;
+    border-color: #ddb892;
+    color: #432818;
+}
+.catalog-grid .card:nth-child(2) .card-price {
+    color: #6f4518;
+}
+.catalog-grid .card:nth-child(2) .btn-add {
+    background-color: #cfa580;
+    color: #2b180a;
+}
+
+.catalog-grid .card:nth-child(3) {
+    background-color: #ffd6e0;
+    border-color: #ffacc5;
+    color: #590d22;
+}
+.catalog-grid .card:nth-child(3) .card-price {
+    color: #a4133c;
+}
+.catalog-grid .card:nth-child(3) .btn-add {
+    background-color: #ff8fab;
+    color: #3d0816;
+}
+
+.catalog-grid .card:nth-child(4) {
+    background-color: #e2d4f0;
+    border-color: #c8b6ff;
+    color: #2b193d;
+}
+.catalog-grid .card:nth-child(4) .card-price {
+    color: #5a189a;
+}
+.catalog-grid .card:nth-child(4) .btn-add {
+    background-color: #b892ff;
+    color: #1a0b2e;
+}
+
+
+.cart-panel {
+    width: 300px;
+    background-color: #ffffff;
+    border: 2px solid #bde0fe;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.hidden {
+    display: none;
+}
+
+.cart-list {
+    list-style: none;
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.95rem;
+    border-bottom: 1px dashed #d8e2dc;
+    padding-bottom: 6px;
+}
+
+.btn-remove {
+    background-color: #ffccd5;
+    color: #800f2f;
+    border: none;
+    border-radius: 4px;
+    padding: 2px 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cart-total {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.btn-primary {
+    width: 100%;
+    background-color: #a2d2ff;
+    color: #1d3557;
+}
+
+.order-message {
+    margin-top: 10px;
+    color: #2d6a4f;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
